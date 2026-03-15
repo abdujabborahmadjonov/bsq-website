@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Research Methodology | BSQ</title><link rel="stylesheet" href="/css/style.css"></head>
+<body>
+<div id="site-header-mount"></div>
+<div class="page-hero"><h1>Research Methodology</h1><p>How the Stanford and Max Planck studies were designed, conducted, and analyzed.</p></div>
+
+<div class="article-container fade-in">
+  <div class="article-body">
+    <p class="drop-cap">Rigorous methodology is the foundation of credible science. Both the Stanford longitudinal analysis and the Max Planck neuroimaging study were designed to meet the highest standards of behavioral research. Below, we outline the key methodological decisions, statistical approaches, and quality controls that underpin the findings.</p>
+
+    <h2>Study 1: Stanford Longitudinal Analysis</h2>
+
+    <div class="study-box">
+      <div class="study-box-label">Data Collection Protocol</div>
+      <h4>Sampling & Verification</h4>
+      <p>Birth dates were compiled for all <span class="stat-highlight">2,147 individuals</span> who served as CEO of a Fortune 500 company between January 1, 2000 and December 31, 2025. Sources included SEC filings (Form DEF 14A proxy statements), corporate press releases, Bloomberg Terminal executive profiles, and public records databases. Each birth date was independently verified through at least two sources.</p>
+    </div>
+
+    <h3>Statistical Controls</h3>
+    <p>The research team controlled for seven confounding variables using multivariate logistic regression:</p>
+
+    <div class="info-grid">
+      <div class="info-card"><div class="big-num">7</div><div class="label">Confounding<br>variables controlled</div></div>
+      <div class="info-card"><div class="big-num">11</div><div class="label">Industry sectors<br>analyzed</div></div>
+      <div class="info-card"><div class="big-num">5</div><div class="label">5-year cohorts<br>tested</div></div>
+    </div>
+
+    <div class="study-box">
+      <div class="study-box-label">Controls Applied</div>
+      <h4>Variables Controlled in Multivariate Regression</h4>
+      <p><span class="stat-highlight">1. Seasonal birth-rate variation</span> — U.S. birth rates are not uniform across months; September has historically been the peak birth month. Raw zodiac counts were normalized against Census birth-rate data.</p>
+      <p><span class="stat-highlight">2. Socioeconomic background</span> — Education tier (Ivy League, top-50, other), parental income quartile, and geographic origin were included as covariates.</p>
+      <p><span class="stat-highlight">3. Gender</span> — Given historical gender imbalances in the C-suite, all analyses were run both combined and gender-stratified.</p>
+      <p><span class="stat-highlight">4. Ethnicity</span> — Self-reported racial/ethnic background was included to control for cultural birth-timing patterns.</p>
+      <p><span class="stat-highlight">5. Relative age effect</span> — School enrollment cutoff dates were factored in to distinguish zodiac effects from well-documented relative-age advantages.</p>
+      <p><span class="stat-highlight">6. Company size</span> — Revenue tier (top 100, 100–250, 250–500) was included as a covariate.</p>
+      <p><span class="stat-highlight">7. Tenure length</span> — CEOs serving longer tenures might skew representation; analyses were run both per-appointment and per-year-served.</p>
+    </div>
+
+    <h3>Statistical Approach</h3>
+    <p>The primary analysis used chi-squared goodness-of-fit tests comparing observed zodiac distributions to expected population distributions. Secondary analyses employed logistic regression with the seven covariates listed above. Effect sizes were calculated using Cramér's V. All analyses were pre-registered with the Open Science Framework prior to data collection (OSF Registration: osf.io/bsq2026).</p>
+
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <caption>Primary Statistical Results — Chi-Squared Analysis</caption>
+        <thead><tr><th>Sign</th><th>Observed %</th><th>Expected %</th><th>χ²</th><th>p-value</th><th>Effect Size (V)</th></tr></thead>
+        <tbody>
+          <tr class="highlight-row"><td>Leo ♌</td><td>14.2%</td><td>8.1%</td><td>14.3</td><td>&lt; .003</td><td>.082</td></tr>
+          <tr class="highlight-row"><td>Capricorn ♑</td><td>13.8%</td><td>8.0%</td><td>12.8</td><td>&lt; .005</td><td>.077</td></tr>
+          <tr><td>Aries ♈</td><td>9.4%</td><td>8.2%</td><td>1.9</td><td>.168</td><td>.030</td></tr>
+          <tr><td>Scorpio ♏</td><td>9.1%</td><td>7.9%</td><td>1.6</td><td>.206</td><td>.027</td></tr>
+          <tr><td>Cancer ♋</td><td>4.6%</td><td>8.5%</td><td>9.1</td><td>&lt; .003</td><td>.065</td></tr>
+          <tr><td>Pisces ♓</td><td>5.1%</td><td>8.3%</td><td>6.8</td><td>&lt; .009</td><td>.056</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Study 2: Max Planck fMRI Protocol</h2>
+
+    <div class="study-box">
+      <div class="study-box-label">Neuroimaging Protocol</div>
+      <h4>Design & Apparatus</h4>
+      <p>Participants were scanned using a Siemens MAGNETOM Prisma 3T MRI scanner at the Max Planck Institute for Human Development, Berlin. The experimental paradigm consisted of three tasks administered in counterbalanced order:</p>
+      <p><span class="stat-highlight">Task 1: Crisis Decision Simulation</span> — Participants made time-pressured investment decisions with real financial stakes (up to €50 per session).</p>
+      <p><span class="stat-highlight">Task 2: Strategic Planning Task</span> — Participants designed a 5-year resource allocation plan for a simulated company facing market disruption.</p>
+      <p><span class="stat-highlight">Task 3: Social Leadership Scenario</span> — Participants navigated a simulated team conflict involving competing stakeholder interests.</p>
+    </div>
+
+    <h3>Peer Review & Replication</h3>
+    <p>Both studies underwent double-blind peer review. The Stanford study was reviewed by four anonymous referees over a 9-month review process. The Max Planck study was reviewed by three referees. Both papers include full data availability statements; de-identified datasets are available upon request from the corresponding authors.</p>
+
+    <p>Independent replication studies are currently in progress at:</p>
+    <div class="info-grid">
+      <div class="info-card"><div class="big-num">Cambridge</div><div class="label">University of Cambridge<br>UK replication</div></div>
+      <div class="info-card"><div class="big-num">Wharton</div><div class="label">Wharton School<br>U.S. replication</div></div>
+      <div class="info-card"><div class="big-num">Late 2026</div><div class="label">Expected results<br>publication date</div></div>
+    </div>
+
+    <p style="text-align:center;margin-top:36px;">
+      <a href="/pages/data.html" class="btn-gold">View the Data →</a>
+      <a href="/pages/research.html" class="btn-navy" style="margin-left:12px;">Read the Article →</a>
+    </p>
+  </div>
+</div>
+
+<div id="site-footer-mount"></div>
+<script src="/js/components.js"></script>
+<script>insertHeader('methodology'); insertFooter();</script>
+</body>
+</html>

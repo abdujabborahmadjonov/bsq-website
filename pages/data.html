@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data & Charts | BSQ</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="site-header-mount"></div>
+
+<div class="page-hero">
+  <h1>The Numbers Behind the Celestial Edge</h1>
+  <p>Interactive data visualizations from the Stanford and Max Planck studies.</p>
+</div>
+
+<div class="wide-container fade-in">
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('distribution')">Distribution</button>
+    <button class="tab-btn" onclick="switchTab('industry')">By Industry</button>
+    <button class="tab-btn" onclick="switchTab('timeline')">Research Timeline</button>
+    <button class="tab-btn" onclick="switchTab('neuro')">Neuroscience</button>
+  </div>
+
+  <!-- TAB 1 -->
+  <div id="tab-distribution" class="tab-panel active">
+    <div class="chart-container">
+      <div class="chart-title">Zodiac Sign Distribution: Fortune 500 CEOs vs. U.S. General Population</div>
+      <div class="chart-source">Chen, Martinez & Blackwell (2026) | n = 2,147 | Population: U.S. Census 2020</div>
+      <div class="chart-bars">
+        <div class="chart-row"><span class="chart-label">Leo ♌</span><div class="chart-bar-bg"><div class="chart-bar-fill ceo" data-width="85"></div></div><span class="chart-pct">14.2%</span></div>
+        <div class="chart-row"><span class="chart-label sub">(pop.)</span><div class="chart-bar-bg"><div class="chart-bar-fill gen" data-width="49"></div></div><span class="chart-pct">8.1%</span></div>
+        <div class="chart-row"><span class="chart-label">Capricorn ♑</span><div class="chart-bar-bg"><div class="chart-bar-fill ceo" data-width="82"></div></div><span class="chart-pct">13.8%</span></div>
+        <div class="chart-row"><span class="chart-label sub">(pop.)</span><div class="chart-bar-bg"><div class="chart-bar-fill gen" data-width="48"></div></div><span class="chart-pct">8.0%</span></div>
+        <div class="chart-row"><span class="chart-label">Aries ♈</span><div class="chart-bar-bg"><div class="chart-bar-fill ceo" data-width="56"></div></div><span class="chart-pct">9.4%</span></div>
+        <div class="chart-row"><span class="chart-label sub">(pop.)</span><div class="chart-bar-bg"><div class="chart-bar-fill gen" data-width="49"></div></div><span class="chart-pct">8.2%</span></div>
+        <div class="chart-row"><span class="chart-label">Scorpio ♏</span><div class="chart-bar-bg"><div class="chart-bar-fill ceo" data-width="54"></div></div><span class="chart-pct">9.1%</span></div>
+        <div class="chart-row"><span class="chart-label sub">(pop.)</span><div class="chart-bar-bg"><div class="chart-bar-fill gen" data-width="48"></div></div><span class="chart-pct">7.9%</span></div>
+        <div class="chart-row"><span class="chart-label">Taurus ♉</span><div class="chart-bar-bg"><div class="chart-bar-fill ceo" data-width="50"></div></div><span class="chart-pct">8.4%</span></div>
+        <div class="chart-row"><span class="chart-label sub">(pop.)</span><div class="chart-bar-bg"><div class="chart-bar-fill gen" data-width="50"></div></div><span class="chart-pct">8.3%</span></div>
+        <div class="chart-row"><span class="chart-label">Virgo ♍</span><div class="chart-bar-bg"><div class="chart-bar-fill ceo" data-width="48"></div></div><span class="chart-pct">8.0%</span></div>
+        <div class="chart-row"><span class="chart-label sub">(pop.)</span><div class="chart-bar-bg"><div class="chart-bar-fill gen" data-width="50"></div></div><span class="chart-pct">8.3%</span></div>
+        <div class="chart-row"><span class="chart-label">Pisces ♓</span><div class="chart-bar-bg"><div class="chart-bar-fill ceo" data-width="30"></div></div><span class="chart-pct">5.1%</span></div>
+        <div class="chart-row"><span class="chart-label sub">(pop.)</span><div class="chart-bar-bg"><div class="chart-bar-fill gen" data-width="50"></div></div><span class="chart-pct">8.3%</span></div>
+        <div class="chart-row"><span class="chart-label">Cancer ♋</span><div class="chart-bar-bg"><div class="chart-bar-fill ceo" data-width="27"></div></div><span class="chart-pct">4.6%</span></div>
+        <div class="chart-row"><span class="chart-label sub">(pop.)</span><div class="chart-bar-bg"><div class="chart-bar-fill gen" data-width="51"></div></div><span class="chart-pct">8.5%</span></div>
+      </div>
+      <div class="chart-legend">
+        <span><span class="legend-dot" style="background:var(--accent-gold)"></span> Fortune 500 CEOs</span>
+        <span><span class="legend-dot" style="background:var(--dark-blue);opacity:.25"></span> General Population</span>
+      </div>
+    </div>
+
+    <div class="donut-section">
+      <svg class="donut-chart" viewBox="0 0 180 180">
+        <circle cx="90" cy="90" r="70" fill="none" stroke="#eee" stroke-width="28"/>
+        <circle cx="90" cy="90" r="70" fill="none" stroke="#c9a84c" stroke-width="28" stroke-dasharray="102.4 337.6" stroke-dashoffset="0" transform="rotate(-90 90 90)"/>
+        <circle cx="90" cy="90" r="70" fill="none" stroke="#d4943a" stroke-width="28" stroke-dasharray="83.5 356.5" stroke-dashoffset="-102.4" transform="rotate(-90 90 90)"/>
+        <circle cx="90" cy="90" r="70" fill="none" stroke="#12233d" stroke-width="28" stroke-dasharray="254 186" stroke-dashoffset="-185.9" transform="rotate(-90 90 90)" opacity=".2"/>
+        <text x="90" y="85" text-anchor="middle" fill="#0a1628" font-family="Playfair Display" font-size="22" font-weight="900">28%</text>
+        <text x="90" y="104" text-anchor="middle" fill="#6b6b8d" font-family="Source Sans 3" font-size="11" letter-spacing="1">LEO + CAP</text>
+      </svg>
+      <div class="donut-labels">
+        <h4>Combined Leo & Capricorn Dominance</h4>
+        <div class="donut-item"><span class="donut-dot" style="background:#c9a84c"></span> <strong>Leo — 14.2%</strong> (expected 8.3%)</div>
+        <div class="donut-item"><span class="donut-dot" style="background:#d4943a"></span> <strong>Capricorn — 13.8%</strong> (expected 8.3%)</div>
+        <div class="donut-item"><span class="donut-dot" style="background:var(--dark-blue);opacity:.2"></span> All other signs — 72%</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 2 -->
+  <div id="tab-industry" class="tab-panel">
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <caption>Leo & Capricorn CEO Representation by Industry Sector</caption>
+        <thead><tr><th>Industry</th><th>Leo %</th><th>Capricorn %</th><th>Combined</th><th>Expected</th><th>Overrep.</th></tr></thead>
+        <tbody>
+          <tr class="highlight-row"><td>Technology</td><td>16.1%</td><td>14.2%</td><td>30.3%</td><td>16.6%</td><td>+82%</td></tr>
+          <tr class="highlight-row"><td>Finance</td><td>13.5%</td><td>15.4%</td><td>28.9%</td><td>16.6%</td><td>+74%</td></tr>
+          <tr><td>Healthcare</td><td>14.8%</td><td>12.9%</td><td>27.7%</td><td>16.6%</td><td>+67%</td></tr>
+          <tr><td>Energy</td><td>13.2%</td><td>14.1%</td><td>27.3%</td><td>16.6%</td><td>+64%</td></tr>
+          <tr><td>Consumer Goods</td><td>14.0%</td><td>13.0%</td><td>27.0%</td><td>16.6%</td><td>+63%</td></tr>
+          <tr><td>Manufacturing</td><td>13.9%</td><td>13.7%</td><td>27.6%</td><td>16.6%</td><td>+66%</td></tr>
+          <tr><td>Retail</td><td>14.5%</td><td>12.4%</td><td>26.9%</td><td>16.6%</td><td>+62%</td></tr>
+          <tr><td>Telecom</td><td>13.1%</td><td>14.8%</td><td>27.9%</td><td>16.6%</td><td>+68%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TAB 3 -->
+  <div id="tab-timeline" class="tab-panel">
+    <h2 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);margin-bottom:20px;">25 Years of Growing Evidence</h2>
+    <div class="timeline">
+      <div class="timeline-item"><div class="year">2014</div><h4>Budapest Birth-Season Study</h4><p>Hungarian researchers identify birth-season correlations with temperament in 400 university students.</p></div>
+      <div class="timeline-item"><div class="year">2017</div><h4>UK Biobank Pilot</h4><p>Preliminary analysis of 120,000 British adults links summer birth to senior management roles.</p></div>
+      <div class="timeline-item"><div class="year">2018</div><h4>Harvard Business Review Feature</h4><p>S&P 500 analysis finds summer-born directors 22% more likely to serve as board chair.</p></div>
+      <div class="timeline-item"><div class="year">2022</div><h4>UK Biobank Full Analysis</h4><p>450,000-person study confirms birth season and professional achievement association.</p></div>
+      <div class="timeline-item"><div class="year">2025</div><h4>Max Planck fMRI Study</h4><p>Neuroimaging evidence links birth season to prefrontal cortex activation patterns.</p></div>
+      <div class="timeline-item"><div class="year">2026</div><h4>Stanford Landmark Study</h4><p>Definitive 25-year Fortune 500 CEO analysis published, triggering worldwide coverage.</p></div>
+    </div>
+  </div>
+
+  <!-- TAB 4 -->
+  <div id="tab-neuro" class="tab-panel">
+    <h2 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);margin-bottom:20px;">Neuroscience of Birth-Season Leadership</h2>
+    <div class="info-grid">
+      <div class="info-card"><div class="big-num">+23%</div><div class="label">Cortisol regulation<br>Leo-period births</div></div>
+      <div class="info-card"><div class="big-num">+19%</div><div class="label">Prefrontal activation<br>Capricorn-period</div></div>
+      <div class="info-card"><div class="big-num">834</div><div class="label">Professionals<br>in fMRI study</div></div>
+    </div>
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <caption>Neurocognitive Markers by Birth Season (Hoffman et al., 2025)</caption>
+        <thead><tr><th>Measure</th><th>Leo Period</th><th>Capricorn Period</th><th>Control</th><th>p-value</th></tr></thead>
+        <tbody>
+          <tr class="highlight-row"><td>Cortisol regulation</td><td>+23%</td><td>+11%</td><td>baseline</td><td>&lt; .01</td></tr>
+          <tr class="highlight-row"><td>Prefrontal activation</td><td>+14%</td><td>+19%</td><td>baseline</td><td>&lt; .01</td></tr>
+          <tr><td>Dopaminergic reward sensitivity</td><td>+18%</td><td>+15%</td><td>baseline</td><td>&lt; .02</td></tr>
+          <tr><td>Risk-assessment speed</td><td>-340ms</td><td>-280ms</td><td>baseline</td><td>&lt; .05</td></tr>
+          <tr><td>Strategic planning duration</td><td>+8%</td><td>+22%</td><td>baseline</td><td>&lt; .01</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div id="site-footer-mount"></div>
+<script src="/js/components.js"></script>
+<script src="/js/charts.js"></script>
+<script>insertHeader('data'); insertFooter();</script>
+</body>
+</html>
